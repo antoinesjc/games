@@ -389,6 +389,24 @@
   "license": "Public domain",
   "artist": "Digital file creation, see the contributor names shown in the “User” column of the “File history” section below."
  },
+ "glyphs/馬-bronze.svg": {
+  "file": "馬-bronze.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC-bronze.svg",
+  "license": "Public domain",
+  "artist": "Digital file creation, see the contributor names shown in the “User” column of the “File history” section below."
+ },
+ "glyphs/馬-seal.svg": {
+  "file": "馬-seal.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC-seal.svg",
+  "license": "Public domain",
+  "artist": "Digital file creation, see the contributor names shown in the “User” column of the “File history” section below."
+ },
+ "glyphs/馬-clerical.svg": {
+  "file": "馬-clerical.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC-clerical-han.svg",
+  "license": "Public domain",
+  "artist": "Digital file creation, see the contributor names shown in the “User” column of the “File history” section below."
+ },
  "scapula.jpg": {
   "file": "Shang dynasty inscribed scapula.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Shang_dynasty_inscribed_scapula.jpg",
