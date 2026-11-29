@@ -86,6 +86,10 @@ GLYPHS = {
     "正": ['正-oracle.svg'],
     "爵": ['爵-oracle.svg'],
     "豆": ['豆-oracle.svg'],
+    # 馬 through the ages, for the Club app's Great Chinese University (HSK 1 Pre-unit): bronze, seal, clerical
+    "馬-bronze": ['馬-bronze.svg'],
+    "馬-seal": ['馬-seal.svg', '馬-bigseal.svg'],
+    "馬-clerical": ['馬-clerical.svg', '馬-slip.svg', '馬-silk.svg'],
 }
 PHOTOS = {
     "scapula": ["Shang dynasty inscribed scapula.jpg"],
